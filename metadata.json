@@ -1,0 +1,8 @@
+{
+  "name": "CampusGen",
+  "description": "A collaborative multimodal generative AI suite for university students to create text, graphics, audio, and utility apps.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
